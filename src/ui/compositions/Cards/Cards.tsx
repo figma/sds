@@ -333,7 +333,10 @@ export function productToProductInfoCardProps(
   };
 }
 
-export type ProductInfoCardProps = Pick<CardProps, "asset"> & {
+export type ProductInfoCardProps = Pick<
+  CardProps,
+  "asset" | "interactionProps"
+> & {
   /**
    * The product name
    */

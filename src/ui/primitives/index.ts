@@ -17,6 +17,7 @@ export * from "./Notification/Notification";
 export * from "./Pagination/Pagination";
 export * from "./Radio/Radio";
 export * from "./Search/Search";
+export * from "./SegmentedControl/SegmentedControl";
 export * from "./Select/Select";
 export * from "./Slider/Slider";
 export * from "./Switch/Switch";
