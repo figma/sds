@@ -1,5 +1,5 @@
 // url=<FIGMA_AVATARS_AVATAR_GROUP>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Avatar/Avatar.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Avatar/Avatar.tsx
 // component=AvatarGroup
 
 import figma from "figma"

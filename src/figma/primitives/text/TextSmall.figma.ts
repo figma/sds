@@ -1,5 +1,5 @@
 // url=<FIGMA_TEXT_TEXT_SMALL>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Text/Text.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Text/Text.tsx
 // component=TextSmall
 
 import figma from "figma"

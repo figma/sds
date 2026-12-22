@@ -6,7 +6,7 @@ const FILE_KEY = process.env.FIGMA_FILE_KEY;
 const URL_BASE = "https://api.figma.com/v1/files";
 const URL_BASE_IMAGES = "https://api.figma.com/v1/images";
 const BATCH_JSON_PATH = "../../src/figma/icons/Icons.figma.batch.json";
-const ICON_SOURCE_BASE = "https://github.com/figma/sds/blob/main/src/ui/icons";
+const ICON_SOURCE_BASE = "https://github.com/yunitagrimaldi/sds/blob/main/src/ui/icons";
 // The name of the variant for each icon you want to export.
 // If you dont have variants, you'll need to modify this script.
 const ICON_VARIANT_NAME = "Size=16";

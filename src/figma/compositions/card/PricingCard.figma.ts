@@ -1,5 +1,5 @@
 // url=<FIGMA_CARDS_PRICING_CARD>
-// source=https://github.com/figma/sds/blob/main/src/ui/compositions/Cards/Cards.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/compositions/Cards/Cards.tsx
 // component=PricingCard
 
 import figma from "figma"

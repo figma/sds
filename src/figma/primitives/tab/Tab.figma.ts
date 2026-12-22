@@ -1,5 +1,5 @@
 // url=<FIGMA_TABS_TAB>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Tab/Tab.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Tab/Tab.tsx
 // component=Tab
 
 import figma from "figma"

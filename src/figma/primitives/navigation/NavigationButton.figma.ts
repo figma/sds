@@ -1,5 +1,5 @@
 // url=<FIGMA_NAVIGATION_NAVIGATION_BUTTON>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Navigation/Navigation.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Navigation/Navigation.tsx
 // component=NavigationButton
 
 import figma from "figma";

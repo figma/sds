@@ -1,5 +1,5 @@
 // url=<FIGMA_SECTIONS_HEADER>
-// source=https://github.com/figma/sds/blob/main/src/ui/compositions/Headers/Headers.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/compositions/Headers/Headers.tsx
 // component=Header
 
 import figma from "figma"

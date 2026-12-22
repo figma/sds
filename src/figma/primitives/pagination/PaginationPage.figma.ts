@@ -1,5 +1,5 @@
 // url=<FIGMA_PAGINATION_PAGINATION_PAGE>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Pagination/Pagination.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Pagination/Pagination.tsx
 // component=PaginationPage
 
 import figma from "figma";

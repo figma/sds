@@ -1,5 +1,5 @@
 // url=<FIGMA_SECTIONS_FOOTER>
-// source=https://github.com/figma/sds/blob/main/src/ui/compositions/Footers/Footers.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/compositions/Footers/Footers.tsx
 // component=Footer
 
 import figma from "figma"

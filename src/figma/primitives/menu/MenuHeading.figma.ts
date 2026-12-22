@@ -1,5 +1,5 @@
 // url=<FIGMA_MENU_MENU_HEADING>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Menu/Menu.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Menu/Menu.tsx
 // component=MenuHeading
 
 import figma from "figma"

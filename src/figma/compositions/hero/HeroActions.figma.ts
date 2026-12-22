@@ -1,5 +1,5 @@
 // url=<FIGMA_SECTIONS_HERO_ACTIONS>
-// source=https://github.com/figma/sds/blob/main/src/ui/compositions/Sections/Heroes.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/compositions/Sections/Heroes.tsx
 // component=Hero
 
 import figma from "figma"

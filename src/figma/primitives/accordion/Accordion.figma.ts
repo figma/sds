@@ -1,5 +1,5 @@
 // url=<FIGMA_ACCORDION_ACCORDION>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Accordion/Accordion.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Accordion/Accordion.tsx
 // component=Accordion
 
 import figma from "figma";

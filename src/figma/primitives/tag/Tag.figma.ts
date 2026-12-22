@@ -1,5 +1,5 @@
 // url=<FIGMA_TAGS_TAG>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Tag/Tag.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Tag/Tag.tsx
 // component=Tag
 
 import figma from "figma";

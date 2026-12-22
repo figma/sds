@@ -1,5 +1,5 @@
 // url=<FIGMA_SEGMENTED_CONTROL_SEGMENTED_CONTROL>
-// source=src/ui/primitives/SegmentedControl/SegmentedControl.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/SegmentedControl/SegmentedControl.tsx
 // component=SegmentedControl
 import figma from "figma"
 // The "_Segmented control base" items start with an underscore, so Figma does

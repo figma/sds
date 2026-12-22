@@ -1,5 +1,5 @@
 // url=<FIGMA_BUTTONS_BUTTON_DANGER>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Button/Button.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Button/Button.tsx
 // component=Button
 
 import figma from "figma";

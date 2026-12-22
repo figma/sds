@@ -1,5 +1,5 @@
 // url=<FIGMA_TEXT_TEXT_CONTENT_HEADING>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Text/Text.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Text/Text.tsx
 // component=TextContentHeading
 
 import figma from "figma"

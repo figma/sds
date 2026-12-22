@@ -1,5 +1,5 @@
 // url=<FIGMA_INPUTS_RADIO_GROUP>
-// source=https://github.com/figma/sds/blob/main/src/ui/primitives/Radio/Radio.tsx
+// source=https://github.com/yunitagrimaldi/sds/blob/main/src/ui/primitives/Radio/Radio.tsx
 // component=RadioGroup
 
 import figma from "figma";
