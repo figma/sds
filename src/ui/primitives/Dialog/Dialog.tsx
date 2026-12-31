@@ -13,8 +13,10 @@ import {
 import {
   Dialog as RACDialog,
   DialogTrigger as RACDialogTrigger,
+  HeadingContext,
   Modal as RACModal,
   ModalOverlay as RACModalOverlay,
+  useContextProps,
   type DialogProps as RACDialogProps,
   type DialogTriggerProps as RACDialogTriggerProps,
   type ModalOverlayProps as RACModalOverlayProps,
@@ -79,8 +81,16 @@ export function DialogButton({
 
 export type DialogTitleProps = TextHeadingProps;
 export function DialogTitle({ className, ...props }: DialogTitleProps) {
+  // Use the dialog's heading ID while keeping TextHeading's element and styles.
+  const [{ id }] = useContextProps(
+    { slot: "title", id: props.id },
+    null,
+    HeadingContext,
+  );
   const classNames = clsx(className, "dialog-title");
-  return <TextHeading {...props} slot="title" className={classNames} />;
+  return (
+    <TextHeading {...props} id={id} slot="title" className={classNames} />
+  );
 }
 
 export type DialogDescriptionProps = TextProps;
